@@ -1,0 +1,162 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Landing Page Styling */
+.retro-card {
+    background-color: #fdf5e6;
+    padding: 40px;
+    border: 3px solid #5d4037;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 10px 10px 0px #5d4037;
+    width: 90%;
+    max-width: 500px;
+}
+
+/* Responsive Collage Title */
+.collage-title {
+    display: flex;
+    flex-wrap: wrap; /* Allows "DO" to drop below "TO" on small screens */
+    justify-content: center;
+    gap: 10px;
+}
+
+.word {
+    display: flex;
+    gap: 5px;
+}
+
+.retro-letter {
+    display: inline-block;
+    background-color: var(--bg);
+    color: white;
+    padding: 15px;
+    font-size: clamp(2rem, 10vw, 3.5rem); /* Scales size based on screen */
+    font-weight: bold;
+    border: 2px solid #333;
+    transform: rotate(var(--rot));
+    box-shadow: 4px 4px 0px #333;
+}
+
+.retro-subtitle {
+    letter-spacing: 5px;
+    color: #5d4037;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+#start-btn {
+    margin-top: 30px;
+    padding: 12px 40px;
+    background: #5d4037;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* To-Do Container */
+#todo-container {
+    background: #fff;
+    width: 95%;
+    max-width: 400px;
+    border: 2px solid #333;
+    box-shadow: 10px 10px 0px #5d4037;
+}
+
+.hidden { display: none !important; }
+
+.table-header {
+    background-color: #d1a7a7;
+    padding: 15px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-bottom: 2px solid #333;
+}
+
+.input-section {
+    padding: 15px;
+    display: flex;
+    gap: 5px;
+}
+
+input#tasks {
+    flex: 1;
+    border: 1px solid #ccc;
+    padding: 10px;
+    font-family: inherit;
+}
+
+#add-btn {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 0 15px;
+    cursor: pointer;
+}
+
+/* Alignment Styling */
+.list-labels {
+    display: flex;
+    background: #eeeeee;
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border-top: 2px solid #333;
+    border-bottom: 1px solid #333;
+}
+
+.col-done { width: 45px; } /* Fixed width for alignment */
+.col-task { flex: 1; }
+
+ul { list-style: none; padding: 0; margin: 0; }
+
+li {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    border-bottom: 1px dashed #ccc;
+}
+
+.task-checkbox {
+    width: 20px;
+    height: 20px;
+    margin-right: 25px; /* Ensures text stays in "Task" column */
+    cursor: pointer;
+}
+
+.task-text {
+    flex: 1;
+    font-size: 1rem;
+    word-break: break-all;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.delete-btn {
+    background: #ffeded;
+    border: 1px solid #d1a7a7;
+    color: #d1a7a7;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* Mobile Tweak */
+@media (max-width: 400px) {
+    .retro-card { padding: 20px; }
+    .retro-letter { padding: 10px; }
+}

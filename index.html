@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>To Do list</title>
+</head>
+<body>
+    <!-- landing page -->
+    <div id="landing-page" class="retro-card">
+        <div class="collage-title">
+            <div class="word">
+                <span class="retro-letter" style="--bg: #e63946; --rot: -4deg;">T</span>
+                <span class="retro-letter" style="--bg: #f4a261; --rot: 5deg;">O</span>
+            </div>
+            <div class="word">
+                <span class="retro-letter" style="--bg: #2a9d8f; --rot: -3deg;">D</span>
+                <span class="retro-letter" style="--bg: #e9c46a; --rot: 2deg;">O</span>
+            </div>
+        </div>
+        <p class="retro-subtitle">EST. 2026 PLANNER</p>
+        <button id="start-btn">MAKE</button>
+    </div>
+    <!-- todo list page -->
+    <div id="todo-container" class="hidden">
+        <div class="table-header">TO-DO LIST</div>
+        
+        <div class="input-section">
+            <input type="text" id="tasks" placeholder="Enter a new task...">
+            <button id="add-btn">ADD</button>
+        </div>
+        
+        <div class="list-labels">
+            <span class="col-done">Done</span>
+            <span class="col-task">Task</span>
+        </div>
+        
+        <ul id="task-list"></ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
